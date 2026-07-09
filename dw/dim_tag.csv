@@ -1,0 +1,761 @@
+tag_key,tag_name
+1,Age Regression
+2,Antihero Protagonist
+3,Aristocracy
+4,Army Building
+5,Business Management
+6,Businessmen
+7,Calm Protagonist
+8,Cautious Protagonist
+9,Character Growth
+10,Charismatic Protagonist
+11,Clever Protagonist
+12,Cold Protagonist
+13,Cunning Protagonist
+14,Dark
+15,Discrimination
+16,Eidetic Memory
+17,Empires
+18,European Ambience
+19,Handsome Male Lead
+20,Hated Protagonist
+21,Kingdoms
+22,Knights
+23,Loyal Subordinates
+24,Magic
+25,Magic Beasts
+26,Magical Technology
+27,Male Protagonist
+28,Management
+29,Mature Protagonist
+30,Misunderstandings
+31,Murders
+32,Nobles
+33,Pets
+34,Politics
+35,Power Struggle
+36,Pragmatic Protagonist
+37,Proactive Protagonist
+38,Racism
+39,Rebellion
+40,Reporters
+41,Royalty
+42,Ruthless Protagonist
+43,Saving the World
+44,Schemes And Conspiracies
+45,Second Chance
+46,Shapeshifters
+47,Special Abilities
+48,Stoic Characters
+49,Strategist
+50,Sudden Wealth
+51,Sword Wielder
+52,Terrorists
+53,Time Travel
+54,Underestimated Protagonist
+55,Wars
+56,Weak to Strong
+57,Arranged Marriage
+58,Beautiful Female Lead
+59,Caring Protagonist
+60,Cultivation
+61,Devoted Love Interests
+62,Doting Love Interests
+63,Enemies Become Allies
+64,Evil Organizations
+65,Familial Love
+66,Family Conflict
+67,Hiding True Identity
+68,Love Triangles
+69,Modern Day
+70,Overpowered Protagonist
+71,Polygamy
+72,Reincarnation
+73,Siblings Not Related by Blood
+74,Strong Love Interests
+75,System Administrator
+76,Transmigration
+77,Wealthy Characters
+78,Academy
+79,Demi-Humans
+80,Determined Protagonist
+81,Different Social Status
+82,Elemental Magic
+83,Elves
+84,Fantasy World
+85,Human-Nonhuman Relationship
+86,Maids
+87,Master-Servant Relationship
+88,Medieval
+89,Mob Protagonist
+90,Reincarnated in a Game World
+91,Reincarnated in Another World
+92,Seeing Things Other Humans Can't
+93,Seven Deadly Sins
+94,Sword And Magic
+95,Transported into a Game World
+96,Transported to Another World
+97,Villainess Noble Girls
+98,Witches
+99,Adopted Protagonist
+100,Alternate World
+101,Beastkin
+102,Blood Manipulation
+103,Bloodlines
+104,Charming Protagonist
+105,Cheats
+106,Comedic Undertone
+107,Death of Loved Ones
+108,Demons
+109,Dense Protagonist
+110,Doctors
+111,Game Elements
+112,Genius Protagonist
+113,Healers
+114,Hiding True Abilities
+115,Lack of Common Sense
+116,Love Interest Falls in Love First
+117,Low-key Protagonist
+118,Medical Knowledge
+119,Military
+120,Modern Knowledge
+121,Monsters
+122,Multiple Timelines
+123,Part-Time Job
+124,Past Plays a Big Role
+125,Philosophical
+126,Previous Life Talent
+127,Saints
+128,Secret Identity
+129,Servants
+130,Strength-based Social Hierarchy
+131,Strong to Stronger
+132,Time Skip
+133,Tragic Past
+134,Unconditional Love
+135,Unreliable Narrator
+136,Alchemy
+137,Ancient Times
+138,Artifacts
+139,Battle Competition
+140,Beasts
+141,Body Tempering
+142,Dao Comprehension
+143,Fast Cultivation
+144,First-time Interc**rse
+145,Galge
+146,Gamers
+147,Ghosts
+148,Grinding
+149,Hard-Working Protagonist
+150,Harem-seeking Protagonist
+151,Kuudere
+152,Late Romance
+153,Level System
+154,Limited Lifespan
+155,Master-Disciple Relationship
+156,Multiple POV
+157,Righteous Protagonist
+158,Romantic Subplot
+159,Sect Development
+160,S*xual Cultivation Technique
+161,Shameless Protagonist
+162,Skill Assimilation
+163,Spirits
+164,Survival
+165,Tsundere
+166,Unique Cultivation Technique
+167,Ancient China
+168,Divorce
+169,Female Protagonist
+170,Revenge
+171,Short Story
+172,Soldiers
+173,Unrequited Love
+174,Cold Love Interests
+175,Coming of Age
+176,Cooking
+177,Curses
+178,Family Business
+179,Farming
+180,Poor to Rich
+181,Slow Romance
+182,Teachers
+183,Ugly to Beautiful
+184,Battle Academy
+185,Death
+186,Doting Parents
+187,Engineer
+188,Fast Learner
+189,Fearless Protagonist
+190,Friendship
+191,Futuristic Setting
+192,Mutated Creatures
+193,Mutations
+194,Outer Space
+195,Protagonist Strong from the Start
+196,Siblings
+197,Sibling's Care
+198,Abusive Characters
+199,Age Progression
+200,Child Abuse
+201,Child Protagonist
+202,Crime
+203,Criminals
+204,Depictions of Cruelty
+205,Dreams
+206,Episodic
+207,Evil Gods
+208,Evil Religions
+209,Exorcism
+210,Folklore
+211,Gangs
+212,Gore
+213,Insects
+214,Investigations
+215,Movies
+216,Mystery Solving
+217,Mythical Beasts
+218,Mythology
+219,Orphans
+220,Police
+221,Possession
+222,Precognition
+223,Priests
+224,Religions
+225,Serial Killers
+226,Single Parent
+227,Thriller
+228,Time Loop
+229,Weak Protagonist
+230,Zombies
+231,Abandoned Children
+232,Childcare
+233,Doting Older Siblings
+234,Found Family
+235,Army
+236,War Records
+237,Absent Parents
+238,Acting
+239,Appearance Changes
+240,Appearance Different from Actual Age
+241,Beast Companions
+242,Broken Engagement
+243,Complex Family Relationships
+244,Confident Protagonist
+245,Daoism
+246,Hidden Abilities
+247,Interdimensional Travel
+248,Jack of All Trades
+249,Kind Love Interests
+250,Leadership
+251,Magical Space
+252,Marriage
+253,Merchants
+254,Multiple Identities
+255,Multiple Realms
+256,Multiple Reincarnated Individuals
+257,Multiple Transported Individuals
+258,Parallel Worlds
+259,World Hopping
+260,World Travel
+261,Adapted to Anime
+262,Adapted to Manga
+263,Adopted Children
+264,Adventurers
+265,Cute Children
+266,Cute Story
+267,Divine Protection
+268,Dungeons
+269,Familiars
+270,Family
+271,Gods
+272,Guilds
+273,Heartwarming
+274,S*aves
+275,Vampires
+276,Adapted to Manhwa
+277,Brotherhood
+278,Carefree Protagonist
+279,Famous Parents
+280,Animal Rearing
+281,Apocalypse
+282,Artifact Crafting
+283,Bookworm
+284,Boss-Subordinate Relationship
+285,Chat Rooms
+286,Debts
+287,Disabilities
+288,Divination
+289,Economics
+290,Evolution
+291,Eye Powers
+292,Fantasy Creatures
+293,Golems
+294,Kingdom Building
+295,Loner Protagonist
+296,Magic Formations
+297,Manipulative Characters
+298,Mysterious Past
+299,Organized Crime
+300,Pill Concocting
+301,Poisons
+302,Post-apocalyptic
+303,Psychic Powers
+304,Scientists
+305,Secret Organizations
+306,Secretive Protagonist
+307,Strategic Battles
+308,Survival Game
+309,Teamwork
+310,Unique Weapons
+311,Books
+312,Clingy Lover
+313,Demonic Cultivation Technique
+314,Female Master
+315,Immortals
+316,Imperial Harem
+317,Interconnected Storylines
+318,Persistent Love Interests
+319,Secrets
+320,Selfless Protagonist
+321,Mistaken Identity
+322,Older Love Interests
+323,Sibling Rivalry
+324,Younger Brothers
+325,Younger Sisters
+326,Non-humanoid Protagonist
+327,Quiet Characters
+328,Reincarnated as a Monster
+329,Transformation Ability
+330,Arrogant Characters
+331,Childhood Friends
+332,Clones
+333,Cosmic Wars
+334,Cruel Characters
+335,Earth Invasion
+336,Godly Powers
+337,Lucky Protagonist
+338,Nationalism
+339,Necromancer
+340,Sudden Strength Gain
+341,Summoning Magic
+342,Virtual Reality
+343,Celebrities
+344,Dancers
+345,Depression
+346,Game Ranking System
+347,Helpful Protagonist
+348,Inferiority Complex
+349,Music
+350,Near-Death Experience
+351,Past Trauma
+352,Roommates
+353,Showbiz
+354,Sickly Characters
+355,Singers
+356,God-human Relationship
+357,Wizards
+358,Accelerated Growth
+359,Assassins
+360,Average-looking Protagonist
+361,Classic
+362,Demon Lord
+363,Dragon Slayers
+364,Dragons
+365,Fox Spirits
+366,Hunters
+367,Mysterious Family Background
+368,Mysterious Illness
+369,Prison
+370,Prophecies
+371,Secret Crush
+372,Secret Relationship
+373,Smart Couple
+374,Spirit Users
+375,Blackmail
+376,Bullying
+377,Corruption
+378,Lawyers
+379,Money Grubber
+380,Adapted to Drama
+381,Generals
+382,Marriage of Convenience
+383,Possessive Characters
+384,Power Couple
+385,Yandere
+386,Childish Protagonist
+387,Overprotective Siblings
+388,Parody
+389,Harsh Training
+390,Tribal Society
+391,Unlimited Flow
+392,Adapted to Manhua
+393,Aliens
+394,Artificial Intelligence
+395,Clan Building
+396,Hackers
+397,Incest
+398,Male Yandere
+399,Martial Spirits
+400,Obsessive Love
+401,Pill Based Cultivation
+402,Protagonist with Multiple Bodies
+403,Psychopaths
+404,R*pe Victim Becomes Lover
+405,Reverse R*pe
+406,R*pe
+407,Sadistic Characters
+408,S*xual Abuse
+409,Sharing A Body
+410,Sharp-tongued Characters
+411,Slow Growth at Start
+412,Soul Power
+413,Souls
+414,Technological Gap
+415,Torture
+416,Transplanted Memories
+417,Werebeasts
+418,Fallen Nobility
+419,Long Separations
+420,Sealed Power
+421,Parent Complex
+422,Pregnancy
+423,Dao Companion
+424,Enemies Become Lovers
+425,Heavenly Tribulation
+426,Kidnappings
+427,Lazy Protagonist
+428,Personality Changes
+429,Dolls/Puppets
+430,Naive Protagonist
+431,R-15
+432,Shota
+433,Betrayal
+434,Playful Protagonist
+435,First Love
+436,Twins
+437,M*sturbation
+438,Nudity
+439,Pe*verted Protagonist
+440,R-18
+441,Voyeurism
+442,Angels
+443,Curious Protagonist
+444,Fanaticism
+445,Firearms
+446,Gunfighters
+447,Herbalist
+448,Human Experimentation
+449,Library
+450,Gate to Another World
+451,Rivalry
+452,Inscriptions
+453,Spatial Manipulation
+454,Heroes
+455,Quirky Characters
+456,College/University
+457,Contracts
+458,Famous Protagonist
+459,Living Abroad
+460,Monster Society
+461,Monster Tamer
+462,Suicides
+463,Twisted Personality
+464,Cannibalism
+465,Forced Living Arrangements
+466,Forced Marriage
+467,Poor Protagonist
+468,Store Owner
+469,Transported Modern Structure
+470,Detectives
+471,Livestreaming
+472,Omegaverse
+473,Writers
+474,Younger Love Interests
+475,Aggressive Characters
+476,Black Belly
+477,Hot-blooded Protagonist
+478,Popular Love Interests
+479,Chuunibyou
+480,World Tree
+481,Crafting
+482,Honest Protagonist
+483,Loli
+484,S*ave Harem
+485,Bickering Couple
+486,Cryostasis
+487,Dead Protagonist
+488,Dishonest Protagonist
+489,Half-human Protagonist
+490,Humanoid Protagonist
+491,Language Barrier
+492,Race Change
+493,Anti-social Protagonist
+494,Time Paradox
+495,Mind Break
+496,Jealousy
+497,Love Rivals
+498,God Protagonist
+499,Identity Crisis
+500,Multiple Protagonists
+501,Unlucky Protagonist
+502,Apathetic Protagonist
+503,Court Official
+504,Flashbacks
+505,Amnesia
+506,Awkward Protagonist
+507,Distrustful Protagonist
+508,Student-Teacher Relationship
+509,Ability Steal
+510,Animal Characteristics
+511,Brainwashing
+512,Dungeon Master
+513,Genetic Modifications
+514,Hypnotism
+515,Monster Girls
+516,Parasites
+517,Sentient Objects
+518,Skill Creation
+519,Summoned Hero
+520,Tentacles
+521,Easy Going Life
+522,Chefs
+523,Returning from Another World
+524,Restaurant
+525,Sister Complex
+526,Award-winning Work
+527,Cowardly Protagonist
+528,S*ave Protagonist
+529,Unique Weapon User
+530,Forced into a Relationship
+531,Cute Protagonist
+532,Crossover
+533,Engagement
+534,Evil Protagonist
+535,Pretend Lovers
+536,Androids
+537,Confinement
+538,F*llatio
+539,Introverted Protagonist
+540,Matriarchy
+541,S*x S*aves
+542,Blacksmith
+543,Inheritance
+544,Reincarnated as an Object
+545,Selfish Protagonist
+546,Models
+547,Photography
+548,Conditional Power
+549,Destiny
+550,Mind Control
+551,Dwarfs
+552,Emotionally Weak Protagonist
+553,Netorase
+554,Childhood Love
+555,Goblins
+556,Goddesses
+557,Shikigami
+558,Succubus
+559,Outcasts
+560,Terminal Illness
+561,Affair
+562,Cohabitation
+563,Netori
+564,S*x Friends
+565,Timid Protagonist
+566,Delinquents
+567,Early Romance
+568,Fairies
+569,Homunculus
+570,Mismatched Couple
+571,Domestic Affairs
+572,Gambling
+573,Trickster
+574,Card Games
+575,Fated Lovers
+576,Heterochromia
+577,Lost Civilizations
+578,Tomboyish Female Lead
+579,Adultery
+580,Couple Growth
+581,Archery
+582,Adapted to Drama CD
+583,Long-distance Relationship
+584,Clumsy Love Interests
+585,Love at First Sight
+586,Butlers
+587,Lovers Reunited
+588,Mercenaries
+589,Orcs
+590,Dystopia
+591,Resurrection
+592,Artists
+593,Coma
+594,Living Alone
+595,Multiple Personalities
+596,Polite Protagonist
+597,Sleeping
+598,Invisibility
+599,Pirates
+600,Tower Climbing
+601,MMORPG
+602,Social Outcasts
+603,Stubborn Protagonist
+604,Brother Complex
+605,Co-Workers
+606,Cosplay
+607,Senpai-Kouhai Relationship
+608,Guideverse
+609,Shy Characters
+610,An*l
+611,Exhibitionism
+612,H*ndjob
+613,Masochistic Characters
+614,Toys
+615,Body Swap
+616,Buddhism
+617,Spies
+618,Thieves
+619,Seduction
+620,Blind Protagonist
+621,Cross-dressing
+622,Time Manipulation
+623,Cousins
+624,Mute Character
+625,Otaku
+626,Fat Protagonist
+627,Fat to Fit
+628,Enlightenment
+629,Heaven
+630,Legends
+631,Loneliness
+632,Spirit Advisor
+633,Eunuch
+634,Stockholm Syndrome
+635,Unknown
+636,Feng Shui
+637,Former Hero
+638,Industrialization
+639,Apartment Life
+640,Threesome
+641,Skill Books
+642,Priestesses
+643,Disfigurement
+644,Mpreg
+645,Hikikomori
+646,Reverse Harem
+647,Childhood Promise
+648,Adapted to Game
+649,Adapted to Movie
+650,Fanfiction
+651,Playboys
+652,Otome Game
+653,Phoenixes
+654,Shounen-Ai Subplot
+655,Wishes
+656,C*nnilingus
+657,Paizuri
+658,Sentimental Protagonist
+659,Outdoor Interc**rse
+660,Hospital
+661,Human Weapon
+662,Guardian Relationship
+663,Conflicting Loyalties
+664,Netorare
+665,Programmer
+666,Autism
+667,Androgynous Characters
+668,Protagonist Falls in Love First
+669,Indecisive Protagonist
+670,Polyandry
+671,Forgetful Protagonist
+672,Shoujo-Ai Subplot
+673,Stalkers
+674,Bestiality
+675,Narcissistic Protagonist
+676,Sign Language
+677,Spear Wielder
+678,Hell
+679,Jiangshi
+680,F**anari
+681,Friends Become Enemies
+682,Poetry
+683,Prostit**es
+684,Anti-Magic
+685,Drugs
+686,Student Council
+687,Collection of Short Stories
+688,Breast Fetish
+689,Delusions
+690,Neet
+691,Waiters
+692,Glasses-wearing Protagonist
+693,Ninjas
+694,Samurai
+695,Rich to Poor
+696,Schizophrenia
+697,Non-linear Storytelling
+698,Seven Virtues
+699,Glasses-wearing Love Interests
+700,Online Romance
+701,Incubus
+702,Lottery
+703,Nightmares
+704,Mangaka
+705,Automatons
+706,Shield User
+707,Arms Dealers
+708,Bodyguards
+709,Puppeteers
+710,Office Romance
+711,BDSM
+712,Oneshot
+713,Based on a Video Game
+714,Fleet Battles
+715,Antique Shop
+716,Male to Female
+717,Youkai
+718,Magical Girls
+719,Phobias
+720,Reluctant Protagonist
+721,Onmyouji
+722,Voice Actors
+723,Based on an Anime
+724,Or*y
+725,Pilots
+726,Female to Male
+727,Astrologers
+728,Clubs
+729,Based on a Movie
+730,Biochip
+731,Blind Dates
+732,Druids
+733,Trap
+734,Pharmacist
+735,e-Sports
+736,Genies
+737,Pacifist Protagonist
+738,Sculptors
+739,Fallen Angels
+740,Adapted from Manga
+741,All-Girls School
+742,Amusement Park
+743,Dragon Riders
+744,Based on a Song
+745,Ugly Protagonist
+746,Gladiators
+747,Valkyries
+748,Salaryman
+749,Bands
+750,Grave Keepers
+751,Nurses
+752,Body-double
+753,Elderly Protagonist
+754,Based on a TV Show
+755,Adapted to Visual Novel
+756,Editors
+757,Vocaloid
+758,Fujoshi
+759,Straight Uke
+760,Based on a Visual Novel
